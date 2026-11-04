@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-deaddrop</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-silent-monitor</loc>
     <lastmod>2026-10-15</lastmod>
     <priority>0.8</priority>
