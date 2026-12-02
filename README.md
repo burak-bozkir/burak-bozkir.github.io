@@ -88,6 +88,25 @@ Alanların anlamı:
 ⚠️ JSON'da kayıtlar arasına **virgül** koymayı unutma, sonuncudan sonra virgül **olmayacak**.
 Sayfa boş geliyorsa ilk şüphelenilecek yer burasıdır.
 
+### Açık / koyu temaya uyumlu görseller (diyagramlar)
+
+Bir görselin iki sürümünü hazırla ve aynı klasöre koy:
+
+```
+assets/img/yapay-zeka/miras-problemi-light.png   ← açık tema
+assets/img/yapay-zeka/miras-problemi-dark.png    ← koyu tema
+```
+
+Yazıda **sadece `-light` sürümünü** çağır:
+
+```markdown
+![Açıklama](assets/img/yapay-zeka/miras-problemi-light.png)
+```
+
+Site koyu temadayken `-dark` sürümünü otomatik gösterir, tema düğmesine basınca anında
+değiştirir. `-dark` dosyası yoksa `-light` sürümüne geri döner. Adı `-light` ile
+bitmeyen görseller (ekran görüntüleri vb.) olduğu gibi kalır.
+
 ---
 
 ## 3. GitHub Pages'te yayınlamak

@@ -1,5 +1,17 @@
 [
   {
+    "slug": "yapay-zeka-guvenligi-temelleri",
+    "title": "Yapay Zekâ Güvenliğine Giriş: Yapı Taşları, Tehditler ve Veri",
+    "date": "2026-12-02",
+    "summary": "Yapay zekâ güvenliğinin temelleri: ML ve sinir ağları, LLM'lerin çalışma mantığı, prompt injection ve data poisoning gibi tehditler, AI destekli saldırı ve savunma, miras ve kara kutu problemleri.",
+    "tags": [
+      "AI Security",
+      "Prompt Injection",
+      "LLM",
+      "Temeller"
+    ]
+  },
+  {
     "slug": "tryhackme-deaddrop",
     "title": "TryHackMe Deaddrop — Web Açığından Pivoting ile Domain Admin'e",
     "date": "2026-11-04",

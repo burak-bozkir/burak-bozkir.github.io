@@ -16,6 +16,23 @@
   } catch (e) {}
 })();
 
+// Temaya duyarlı görseller: "ad-light.png" ile biten görseller koyu temada
+// otomatik olarak "ad-dark.png" sürümüne geçer (png/svg/webp/jpg).
+var THEMED_IMG = /-(light|dark)(\.(?:png|svg|webp|jpe?g))$/i;
+function isDark() { return document.documentElement.getAttribute("data-theme") === "dark"; }
+function themedSrc(src, dark) { return src.replace(THEMED_IMG, (dark ? "-dark" : "-light") + "$2"); }
+function syncThemedImages(root) {
+  var dark = isDark();
+  (root || document).querySelectorAll("img").forEach(function (img) {
+    var src = img.getAttribute("src") || "";
+    if (!THEMED_IMG.test(src)) return;
+    var want = themedSrc(src, dark);
+    if (want === src) return;
+    img.onerror = function () { this.onerror = null; this.src = themedSrc(want, false); };
+    img.setAttribute("src", want);
+  });
+}
+
 (function initTheme() {
   document.addEventListener("DOMContentLoaded", function () {
     var btn = document.getElementById("themeToggle");
@@ -30,6 +47,7 @@
       document.documentElement.setAttribute("data-theme", next);
       try { localStorage.setItem("cb-theme", next); } catch (e) {}
       label();
+      syncThemedImages();
     });
   });
 })();
@@ -263,7 +281,12 @@ function initPost() {
         }).join("");
 
       marked.setOptions({ breaks: false, gfm: true });
-      bodyEl.innerHTML = DOMPurify.sanitize(marked.parse(md));
+      var html = DOMPurify.sanitize(marked.parse(md));
+      if (isDark()) {
+        // Koyu temada görseller ilk yüklemede doğru sürümle gelsin (çift indirme olmasın)
+        html = html.replace(/(src="[^"]*?)-light(\.(?:png|svg|webp|jpe?g)")/gi, "$1-dark$2");
+      }
+      bodyEl.innerHTML = html;
 
       if (window.hljs) {
         bodyEl.querySelectorAll("pre code").forEach(function (block) {
