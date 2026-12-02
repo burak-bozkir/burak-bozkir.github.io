@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://burak-bozkir.github.io/sitemap.xml
+Disallow: /kasa/
+
+Sitemap: https://www.burakbozkir.com/sitemap.xml

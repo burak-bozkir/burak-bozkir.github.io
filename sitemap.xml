@@ -1,82 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://burak-bozkir.github.io/</loc>
-    <lastmod>2026-09-04</lastmod>
+    <loc>https://www.burakbozkir.com/</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-deaddrop</loc>
+    <loc>https://www.burakbozkir.com/blog.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.burakbozkir.com/hof.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.burakbozkir.com/hakkimda.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-deaddrop</loc>
     <lastmod>2026-11-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-silent-monitor</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-silent-monitor</loc>
     <lastmod>2026-10-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-proxy</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-proxy</loc>
     <lastmod>2026-10-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-forward</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-forward</loc>
     <lastmod>2026-10-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-credential-harvesting</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-credential-harvesting</loc>
     <lastmod>2026-10-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-intro-to-ad-breaching</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-intro-to-ad-breaching</loc>
     <lastmod>2026-10-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-active-directory-basics</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-active-directory-basics</loc>
     <lastmod>2026-09-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=windows-privilege-escalation</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=windows-privilege-escalation</loc>
     <lastmod>2026-09-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=linux-privilege-escalation</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=linux-privilege-escalation</loc>
     <lastmod>2026-09-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-support</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-support</loc>
     <lastmod>2026-09-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=file-inclusion-path-traversal</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=file-inclusion-path-traversal</loc>
     <lastmod>2026-09-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tcp-ip-temelleri</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tcp-ip-temelleri</loc>
     <lastmod>2026-09-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=tryhackme-recruit</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=tryhackme-recruit</loc>
     <lastmod>2026-09-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=nmap-ile-ag-kesfi</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=nmap-ile-ag-kesfi</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://burak-bozkir.github.io/post.html?p=xss-nedir</loc>
+    <loc>https://www.burakbozkir.com/post.html?p=xss-nedir</loc>
     <lastmod>2026-09-01</lastmod>
     <priority>0.8</priority>
   </url>

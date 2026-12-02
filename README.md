@@ -6,19 +6,25 @@ Tüm kütüphaneler `assets/vendor/` içinde yerel olarak duruyor; site internet
 
 ```
 CyberBlog/
-├── index.html          # Ana sayfa (yazı listesi, arama, etiket filtresi)
+├── index.html          # Ana sayfa (giriş, Blog / Hakkımda blokları, son yazı, konular)
+├── blog.html           # Tüm yazılar (arama, etiket filtresi, aya göre gruplu)
+├── hakkimda.html       # Hakkımda sayfası (yolculuk, araçlar, CV)
 ├── post.html           # Tek yazı görüntüleyici
 ├── assets/
 │   ├── css/style.css   # Tüm tasarım — renkler en üstteki değişkenlerde
 │   ├── js/app.js       # Liste + Markdown render mantığı
 │   ├── vendor/         # marked + highlight.js + DOMPurify (yerel kopya, dokunma)
-│   └── img/            # Yazılarda kullanacağın görseller
+│   ├── img/            # Yazılarda kullanacağın görseller (+ profil.jpg)
+│   └── cv/             # Burak-Bozkir-CV.pdf (Hakkımda'daki "CV'yi indir" butonu)
 ├── posts/
 │   ├── index.json      # YAZI LİSTESİ — her yeni yazıda buraya kayıt eklenir
 │   ├── _sablon.md      # Yeni yazı şablonu (kopyala-yapıştır)
 │   └── *.md            # Yazıların
 └── .nojekyll           # GitHub Pages'in dosyaları olduğu gibi sunması için
 ```
+
+Ana sayfa, blog sayfası ve yazı sayısı `posts/index.json`'dan otomatik dolar —
+yeni yazı eklediğinde başka bir HTML dosyasına dokunman gerekmez.
 
 ---
 
@@ -124,11 +130,22 @@ Push'tan ~1 dakika sonra site kendini günceller.
 
 | Ne | Nerede |
 |---|---|
-| Site adı, hero yazısı, "Hakkında" metni | `index.html` |
+| Ana sayfa sloganı ve tanıtım cümlesi | `index.html` → `<section class="hero">` |
+| Hakkımda metni, "Şu an", yolculuk, araçlar | `hakkimda.html` |
+| Sosyal linkler (GitHub, LinkedIn, TryHackMe, e-posta) | Her HTML dosyasının altındaki `id="iletisim"` bölümü (hepsinde aynı). TryHackMe linkinde `KULLANICI_ADIN` yerine kullanıcı adını yaz |
+| Profil fotoğrafı | `assets/img/profil.jpg` koyman yeterli — dosya yoksa alan gizli kalır |
+| CV | `assets/cv/Burak-Bozkir-CV.pdf` |
 | Renkler (açık + koyu tema) | `assets/css/style.css` en üstteki `:root` ve `[data-theme="dark"]` blokları |
-| Vurgu rengi | `--accent` değişkeni — tek satır değiştirince tüm site değişir |
-| Varsayılan tema | `index.html` ve `post.html` içindeki `<html lang="tr" data-theme="dark">` |
-| Favicon / sekme ikonu | Aynı satırlardaki `<link rel="icon" ...>` — emojiyi değiştir |
+| Vurgu rengi | `--accent` değişkeni — iki temada ayrı ayrı |
+| Varsayılan tema | Ziyaretçinin cihaz ayarı (açık/koyu); düğmeyle seçilen tema tarayıcıda hatırlanır |
+
+---
+
+## Yayın: Vercel + burakbozkir.com
+
+Site artık **Vercel**'de yayında (`https://www.burakbozkir.com`). GitHub'a her push'ta Vercel siteyi kendiliğinden günceller.
+Vercel her şeyi doğru gösterdikten sonra GitHub Pages'i kapat (repo → Settings → Pages → Unpublish),
+yoksa site iki adreste birden yayında kalır.
 
 ---
 
@@ -166,7 +183,7 @@ Site temel SEO için hazır: `sitemap.xml`, `robots.txt`, Open Graph etiketleri 
 1. https://search.google.com/search-console adresine Google hesabınla gir
 2. **URL prefix** seç → `https://burak-bozkir.github.io/` yaz
 3. Doğrulama yöntemi: **HTML tag** seç → sana bir `<meta name="google-site-verification" ...>` satırı verir
-4. O satırdaki `content` kodunu kopyala, `index.html` içindeki şu yorumlu satıra yapıştır ve yorumu (`<!--` ve `-->`) kaldır:
+4. O satırdaki `content` kodunu kopyala, HTML dosyalarındaki şu satıra yapıştır (şu an zaten ekli):
 
 ```html
 <meta name="google-site-verification" content="BURAYA_KODUN">
@@ -184,7 +201,7 @@ Birkaç gün içinde hangi aramalarda çıktığını, kaç tıklama aldığın�
 Kaç kişi geldiğini, hangi sayfanın popüler olduğunu görmek için:
 
 1. https://www.goatcounter.com/ → ücretsiz hesap aç, bir kod (site adı) belirle (örn. `cyberblog`)
-2. Sana verdiği script satırını `index.html` ve `post.html` dosyalarında `</body>`'den hemen önce ekle:
+2. Sana verdiği script satırını `index.html`, `blog.html`, `hakkimda.html` ve `post.html` dosyalarında `</body>`'den hemen önce ekle:
 
 ```html
 <script data-goatcounter="https://SENIN-KODUN.goatcounter.com/count"
