@@ -1,5 +1,18 @@
 [
   {
+    "slug": "yeti-elf-sokoban-reverse-engineering",
+    "title": "Advent of Cyber 2026 SQ2: Box Office — MP4 Kılığındaki ELF'ten Sokoban Flag'ine",
+    "date": "2026-12-07",
+    "summary": "Video sanılan bir dosyada strings ile bulunan bilmece, hex editörle geri yazılan 64 baytlık ELF header'ı, elle çözemediğim bir Sokoban; ardından Ghidra, yapay zekâ ile kod analizi ve BFS çözücüyle flag'e uzanan 'zor yol'.",
+    "tags": [
+      "Reverse Engineering",
+      "Advent of Cyber",
+      "CTF",
+      "Writeup",
+      "Ghidra"
+    ]
+  },
+  {
     "slug": "yapay-zeka-guvenligi-temelleri",
     "title": "Yapay Zekâ Güvenliğine Giriş: Yapı Taşları, Tehditler ve Veri",
     "date": "2026-12-02",
