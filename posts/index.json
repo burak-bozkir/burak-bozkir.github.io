@@ -1,5 +1,17 @@
 [
   {
+    "slug": "prompt-muhendisligi",
+    "title": "Prompt Mühendisliği: LLM'lerle Konuşmanın Anatomisi ve Güvenlik Tarafı",
+    "date": "2026-12-07",
+    "summary": "Yapay zekâ güvenliği serisinin ikinci yazısı: token ve temperature, bir prompt'un bileşenleri, system ve user prompt farkı, few-shot ve chain-of-thought gibi teknikler ve bu tekniklerin saldırgan elindeki karşılıkları.",
+    "tags": [
+      "AI Security",
+      "Prompt Engineering",
+      "LLM",
+      "Prompt Injection"
+    ]
+  },
+  {
     "slug": "yeti-elf-sokoban-reverse-engineering",
     "title": "Advent of Cyber 2026 SQ2: Box Office — MP4 Kılığındaki ELF'ten Sokoban Flag'ine",
     "date": "2026-12-07",

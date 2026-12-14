@@ -180,3 +180,5 @@ Yapay zekâyı bir "sihir" olmaktan çıkarıp parçalarına ayırınca geriye �
 Benim için en akılda kalıcı ders şu oldu: AI güvenliği yepyeni bir dünya gibi görünse de kökleri tanıdık. Güvenilmeyen girdiyi doğrulamamak, aşırı yetki vermek, tedarik zincirini kontrol etmemek... Bunlar web güvenliğinden bildiğimiz hatalar; sadece artık bir modelin içinde yaşıyorlar.
 
 Sıradaki adım, bu kavramları pratiğe dökmek: **prompt injection** senaryolarını uygulamalı denemek ve **OWASP Top 10 for LLM** başlıklarını tek tek ele almak. AI güvenliği tarafında ilerledikçe bunları da yazacağım.
+
+**Serinin devamı:** [Prompt Mühendisliği: LLM'lerle Konuşmanın Anatomisi ve Güvenlik Tarafı](post.html?p=prompt-muhendisligi)
