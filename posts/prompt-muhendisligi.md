@@ -253,3 +253,5 @@ Prompt mühendisliğini öğrenirken fark ettiğim şey, bunun aslında **ikna**
 İlk yazıdaki tespit burada da geçerli: kök neden hâlâ **talimat ile verinin aynı kanalda** olması. Ve web güvenliğinden tanıdık bir ders yine karşımıza çıkıyor: güvenliği, kullanıcının etkileyebildiği bir katmana emanet etme.
 
 Sıradaki adım, bu teknikleri gerçek bir hedefe karşı uygulamak: kasıtlı olarak zafiyetli bırakılmış LLM uygulamalarında prompt injection ve system prompt sızdırma senaryolarını adım adım denemek.
+
+**Serinin devamı:** [Yapay Zekâ Sistemlerini Güvenli Hâle Getirmek: Mimari, Saldırı Yüzeyleri ve Güven Sınırları](post.html?p=yapay-zeka-sistemlerinin-guvenligi)

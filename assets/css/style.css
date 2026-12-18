@@ -228,6 +228,11 @@ img { max-width: 100%; }
 .trow .d { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .trow .t { font-size: 22px; font-weight: 600; letter-spacing: -.015em; line-height: 1.25; }
 .trow .s { font-size: 16px; line-height: 1.55; color: var(--body); }
+.trow .t a, .trow .s a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.trow .t a:hover, .trow .s a:hover { color: var(--accent); }
+.srow { display: grid; grid-template-columns: 240px 1fr; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.srow .t { font-size: 20px; font-weight: 600; letter-spacing: -.015em; line-height: 1.3; }
+.srow .tools { flex: none; }
 .toolbox { display: flex; flex-wrap: wrap; gap: 48px 64px; }
 .toolbox > div:first-child { flex: 1 1 280px; }
 .toolbox > div:first-child p { margin: 16px 0 0; color: var(--body); max-width: 340px; font-size: 16px; }
@@ -296,6 +301,7 @@ img { max-width: 100%; }
   .entry .g { justify-content: flex-start; }
   .month-head { flex-direction: column; align-items: flex-start; }
   .trow { grid-template-columns: 1fr; gap: 8px; }
+  .srow { grid-template-columns: 1fr; gap: 12px; }
   .now > div, .now > div:first-child { padding: 0 0 32px; border-left: 0; border-top: 1px solid var(--line); }
   .now > div:first-child { border-top: 0; }
   .prose { font-size: 17px; }

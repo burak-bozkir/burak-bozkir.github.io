@@ -1,5 +1,18 @@
 [
   {
+    "slug": "yapay-zeka-sistemlerinin-guvenligi",
+    "title": "Yapay Zekâ Sistemlerini Güvenli Hâle Getirmek: Mimari, Saldırı Yüzeyleri ve Güven Sınırları",
+    "date": "2026-12-18",
+    "summary": "Yapay zekâ güvenliği serisinin üçüncü yazısı: bir AI sisteminin mimarisini haritalamak, OWASP Top 10 for LLM ve MITRE ATLAS ile saldırı yüzeylerini isimlendirmek, güven sınırlarını çizip her sınıra güvenli tasarım kontrolleri uygulamak.",
+    "tags": [
+      "AI Security",
+      "OWASP",
+      "MITRE ATLAS",
+      "Threat Modeling",
+      "LLM"
+    ]
+  },
+  {
     "slug": "prompt-muhendisligi",
     "title": "Prompt Mühendisliği: LLM'lerle Konuşmanın Anatomisi ve Güvenlik Tarafı",
     "date": "2026-12-07",
