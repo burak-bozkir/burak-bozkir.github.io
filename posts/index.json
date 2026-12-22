@@ -1,5 +1,21 @@
 [
   {
+    "slug": "tryhackme-athena",
+    "title": "TryHackMe Athena: SMB İpucundan Kernel Rootkit'e Root",
+    "date": "2026-12-22",
+    "summary": "Anonim SMB erişimiyle bulunan bir not gizli bir ping paneline, oradaki command injection (%0A ile filtre bypass) www-data'ya, yazılabilir bir cron script'i athena'ya ve parolasız yüklenen bir Diamorphine kernel rootkit'inin gizli sinyali (kill -57) root'a götürüyor.",
+    "tags": [
+      "CTF",
+      "Command Injection",
+      "SMB",
+      "Linux Privesc",
+      "Rootkit",
+      "Ghidra",
+      "TryHackMe",
+      "Pentest"
+    ]
+  },
+  {
     "slug": "yapay-zeka-sistemlerinin-guvenligi",
     "title": "Yapay Zekâ Sistemlerini Güvenli Hâle Getirmek: Mimari, Saldırı Yüzeyleri ve Güven Sınırları",
     "date": "2026-12-18",
