@@ -1,5 +1,18 @@
 [
   {
+    "slug": "llm-veri-sizintisi",
+    "title": "LLM'den Veri Sızdırmak: Membership Inference, Training Data Extraction ve Prompt Leakage",
+    "date": "2026-12-24",
+    "summary": "Bir dil modelinden yalnızca soru sorarak veri sızdırmanın üç yolu: tek bir klinik senaryosu üzerinden confidence ve loss skorları, modelin neden bazı kayıtları ezberlediği, system prompt'un neden sızdığı ve her birinin nasıl kapatılacağı.",
+    "tags": [
+      "AI Security",
+      "LLM",
+      "Data Privacy",
+      "OWASP",
+      "MITRE ATLAS"
+    ]
+  },
+  {
     "slug": "tryhackme-athena",
     "title": "TryHackMe Athena: SMB İpucundan Kernel Rootkit'e Root",
     "date": "2026-12-22",
